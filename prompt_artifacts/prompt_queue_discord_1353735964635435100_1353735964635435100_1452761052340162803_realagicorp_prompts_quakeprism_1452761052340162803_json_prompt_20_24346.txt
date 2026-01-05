@@ -1,0 +1,27 @@
+Prompt ID: prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346
+Timestamp: 2026-01-05T18:37:47.874796Z
+Source: discord
+Queue: prompt_queue::discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json
+Run: 1/1
+Content:
+Discord channel: prompts_quakeprism
+Channel ID: 1452761052340162803
+Messages aggregated: 2
+Attachments saved for execution (8): attachments/image-48c85.png, attachments/image-50afd.png, attachments/image-711ee.png, ... | mounted at .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346
+Attachment locations:
+- image-48c85.png (76012 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-48c85.png
+- image-50afd.png (133192 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-50afd.png
+- image-711ee.png (123438 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-711ee.png
+- image-99474.png (154705 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-99474.png
+- image-a0dd8.png (193098 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-a0dd8.png
+- image-ba791.png (82387 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-ba791.png
+- image-c089e.png (141245 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-c089e.png
+- image-ed722.png (86819 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452761052340162803_realagicorp_prompts_quakeprism_1452761052340162803_json_prompt_20_24346/image-ed722.png
+
+Discord channel: prompts_quakeprism | ID: 1452761052340162803 | Reaction filter: :white_check_mark:
+
+Messages with required reaction:
+[1] (2025-12-22T20:35:04.967+00:00 | realagiadmin_29264 | id=1452761384084570283) test/screenshot github pages website in https://github.com/realagiorganization/QuakePrism
+Attachments: image.png: /out/1353735964635435100/_media/image-c089e.png ; image.png: /out/1353735964635435100/_media/image-711ee.png ; image.png: /out/1353735964635435100/_media/image-a0dd8.png ; image.png: /out/1353735964635435100/_media/image-ed722.png ; image.png: /out/1353735964635435100/_media/image-48c85.png
+[2] (2025-12-22T20:53:22.271+00:00 | realagiadmin_29264 | id=1452765986510999613) test/screenshot github pages website in https://github.com/realagiorganization/dr57-quake-basic
+Attachments: image.png: /out/1353735964635435100/_media/image-50afd.png ; image.png: /out/1353735964635435100/_media/image-99474.png ; image.png: /out/1353735964635435100/_media/image-ba791.png
