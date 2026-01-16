@@ -1,0 +1,36 @@
+name: gui-bdd
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gui-bdd:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t quakeprism-gui-test .
+
+      - name: Prepare artifacts directory
+        run: mkdir -p artifacts
+
+      - name: Run BDD GUI test
+        run: |
+          docker run --rm \
+            -e CI=1 \
+            -e USE_XVFB=1 \
+            -e ARTIFACTS_DIR=/workspace/artifacts \
+            -v "${{ github.workspace }}/artifacts":/workspace/artifacts \
+            quakeprism-gui-test \
+            ./scripts/run_bdd.sh
+
+      - name: Upload GUI artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gui-test-artifacts
+          path: artifacts
